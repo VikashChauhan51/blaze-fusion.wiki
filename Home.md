@@ -1,1 +1,2 @@
-Welcome to the blaze-fusion wiki!
+# Blaze-Fusion 
+Create .NET apps with SPA feeling without JS.
